@@ -1,0 +1,1064 @@
+\r\n\r\n是否仍要打印？	Do you still want to print?
+\r\n\r\n未映射字段不会被数据替换，可能显示模板默认内容或空白。\r\n仍要继续打印吗？	Unmapped fields will not be replaced by data and may display the template's default content or be blank.\r\nDo you still want to continue printing?
+\r\n\r\n请把程序放在有写入权限的文件夹中。	Please place the program in a folder with write permission.
+\r\n\r\n请检查打印机后，再点击“打印勾选”重试剩余行。	Please check the printer and then click "Print Selected" to retry the remaining rows.
+\r\n\r\n请检查打印机后，重新勾选尚未打印的行再试。	Please check the printer, re-select the rows that have not been printed, and try again.
+\r\nWindows 打印队列已检测到打印任务。	The Windows print queue has detected a print job.
+\r\n……共 	of
+\r\n工作表：	Sheet:
+\r\n数据库：	Database:
+\r\n最近桥接输出：\r\n	Recent Bridge Outputs:
+\r\n最近输出：\r\n	Recent Outputs:
+\r\n本次标签数量较大，请确认无误。\r\n	There are a large number of labels this time. Please confirm that they are correct.
+\r\n桥接错误输出：\r\n	Bridge Error Output:
+\r\n注意：部分打印任务未能由 Windows 打印队列监控确认，请检查打印机是否实际出纸。	Note: Some print jobs could not be confirmed by the Windows print queue monitor. Please check whether the printer is actually outputting paper.
+\r\n确定开始打印吗？	Are you sure you want to start printing?
+\r\n请关闭 Excel 后重试，或检查文件是否损坏。	Please close Excel and try again, or check if the file is corrupted.
+\r\n请在 BarTender 中保存并关闭模板后，再点击「刷新预览」。	Please save and close the template in BarTender before clicking "Refresh Preview."
+\r\n请填写有效打印份数，或在左上角启用默认打印份数。	Please enter a valid number of copies, or enable the default number of copies in the top-left corner.
+\r\n请打开模板核对命名字段，或点击「字段映射…」重新匹配。	Please open the template to check the naming fields, or click "Field Mapping..." to remap.
+\r\n请检查打印机驱动、所选打印机队列和连接状态。	Please check the printer driver, the selected printer queue, and the connection status.
+\r\n请检查文件权限，或关闭 Excel 后重试。	Please check the file permissions or close Excel and try again.
+\r\n请检查模板文件、BarTender 运行状态、字段命名和打印机驱动。	Please check the template file, BarTender running status, field names, and printer driver.
+\r\n请检查模板是否有效、输出目录是否可写、预览用打印机驱动是否正常。	Please check whether the template is valid, whether the output directory is writable, and whether the printer driver for preview is working properly.
+\r\n请检查程序目录与临时目录的写入权限，避免把程序放在只读目录。	Please check the write permissions of the program directory and the temporary directory to avoid placing the program in a read-only directory.
+\r\n请确认已安装 BarTender Automation 版，并关闭可能残留的隐藏 BarTender 进程后重试。	Please confirm that the BarTender Automation Edition is installed, close any remaining hidden BarTender processes, and try again.
+\r\n请重新读取 Excel 后再打印。	Please reload the Excel file before printing.
+\r\n请重新选择 Excel 并读取数据后再打印。	Please reselect Excel, read the data, and then print.
+\r\n请重新选择模板后再点「刷新预览」。	Please select a template again and then click "Refresh Preview."
+\r\n请重新选择模板并刷新预览后再打印。	Please reselect the template and refresh the preview before printing.
+    ·    保存后自动校验绑定并更新状态	·    Automatically verify the binding and update the status after saving
+    ·    工作表：	Sheet:
+    ·    未匹配：	·    Unmatched:
+    ·  Excel 第 	·  Excel Page
+    ·  存货编码：	Internal Reference
+    ·  实际份数：	·  Actual number of copies:
+   BarTender 模板、打印机、字段映射与打印规则。保存一次，系统长期记忆。\r\n	BarTender templates, printers, field mappings, and print rules. Save once, and the system will remember it long-term.
+   进入打印工作区。工作区沿用原标签打印工具的全部规则。\r\n	Enter the printing workspace. The workspace follows all the rules of the original label printing tool.
+  不需要确认，不保存回 Excel，也不写入模板。\r\n	No confirmation required, no saving back to Excel, and no writing to the template.
+  单独保存在程序目录 Config 下，不与原 Excel/模板混写。\r\n	Stored separately in the Config directory of the program, not mixed with the original Excel/template.
+  左上角“返回首页”可回到工作台。临时打印不绑定客户，不写回原始 Excel 或模板。\r\n	Click "Back to Home" in the top-left corner to return to the dashboard. Temporary printing does not link to a customer and does not write back to the original Excel file or template.
+  或到“配置备份 / 恢复”中从备份恢复。\r\n	Or go to "Configuration Backup/Restore" to restore from a backup.
+  打印机状态：	Printer State:
+  打印机：	Printer
+  打印浓度：	Print Density:
+  打印速度：	Print speed
+  按原 Excel 和方案中保存的配置重新加载，临时界面操作不会修改客户默认配置。\r\n	Reload according to the configuration saved in the original Excel file and plan. Temporary interface operations will not modify the customer's default configuration.
+  按默认份数：	By default number of copies:
+  数据行：	Data Line
+  方案卡片标题右侧的 ↻ 小图标可重新生成该方案的缩略图。\r\n\r\n	The small ↻ icon to the right of the scenario card title can regenerate the thumbnail for that scenario.
+  标签总数：	Total number of tags:
+  模板：	Macros:
+  （打印前会把这些值写入 Zebra 打印机）\r\n	(These values will be written to the Zebra printer before printing)
+  （未找到 Excel「打印份数」列，已勾选行使用默认份数）\r\n	(Excel "Number of Copies" column not found; selected rows will use the default number of copies)
+  （未找到 Excel「打印份数」列，已勾选行按 1 张打印）\r\n	(Excel "Number of Copies" column not found; selected rows will be printed as 1 copy each)
+ - 副本	- clone
+ / 共 	of
+ / 实际份数：	 / Actual copies: 
+ · 上一版	Previous Versions:
+ · 共 	of
+ · 显示前 10 个	· Show top 10
+ · 检测到时间回退	· Time rollback detected
+ 个	Pcs
+ 个客户 / 	Customers /
+ 个方案	Plan(s)
+ 个方案将变为“未分组”。\r\n不会删除方案、Excel 或模板。确定继续吗？	plans will become "Ungrouped."\r\nThe plan, Excel file, or template will not be deleted. Are you sure you want to continue?
+ 个未使用）	(not used)
+ 个标签将变为“未分组”。\r\n不会删除方案、收藏、Excel 或模板。确定继续吗？	labels will become "Ungrouped."\r\nScenarios, favorites, Excel files, or templates will not be deleted. Are you sure you want to continue?
+ 个标签方案。	Tagging scheme.
+ 个模板字段	Template Fields
+ 个模板字段未匹配数据列：	template fields do not match the data columns:
+ 个模板未使用	templates not used
+ 个模板，点击“批量设置”修改分组/状态/打印机	templates. Click "Batch Settings" to modify groups/statuses/printers.
+ 个）	Pcs
+ 个，当前 	, current
+ 个，超出后自动删除最旧的。	The oldest one will be automatically deleted when the limit is exceeded.
+ 份	Piece
+ 份打印。可直接输入有效份数。	copies to print. You can directly enter the number of valid copies.
+ 份显示/打印。	Copies to display/print.
+ 份）	Piece
+ 份）\r\n	Piece
+ 份；仅已勾选且列表份数为空/无效的行使用此份数。	copies; this number of copies is only used for rows that are checked and have an empty/invalid number of copies in the list.
+ 列	Columns
+ 列，读取用时 	Column, Read Time
+ 天）	(days)
+ 家	Home
+ 家客户，启用 	Home customer, enable
+ 家异常	Home anomaly
+ 家，异常 	Home, Abnormal
+ 已匹配	Matched
+ 张	Pcs
+ 张\r\n	Pcs
+ 张。\r\n	Pcs
+ 张标签。	labels.
+ 张标签。\r\n	labels.
+ 张）。\r\n	Pcs
+ 张；剩余 	sheets; remaining
+ 条	Pcs
+ 条记录	Records
+ 的值	Value of
+ 秒	seconds
+ 行	row
+ 行\r\n	row
+ 行    ·  客户编码：	Line    ·  Customer Code:
+ 行 / 	row
+ 行 / 1 张	Row / 1 sheet
+ 行 / 1 张（未能由队列确认，请检查出纸）	Line / 1 sheet (not confirmed by the queue, please check the paper output)
+ 行 / 客户编码：	 row / Customer Code: 
+ 行 × 	row
+ 行 — 	row
+ 行…	row
+ 行。\r\n	row
+ 行存在未填写数据。	There is unfilled data in the row.
+ 行已完成（本行 	Line completed (This line
+ 行打印份数；有效时按此份数打印，不会写回 Excel。	Number of copies to print for the row; when enabled, this number of copies will be printed, and the data will not be written back to Excel.
+ 行数据    ·    	Row
+ 行未填写有效打印份数	The row does not have a valid number of copies to print entered.
+ 行未填写有效打印份数。	The row does not have a valid number of copies to print.
+ 行未打印	Line not printed
+ 行（	row
+ 行）…	row
+ 行，	row
+ 行，本行 	Bank, this bank
+ 行：	Rows:
+ 行；只影响本次打印，不写入 Excel。	Rows; only affects this printout and is not written to Excel.
+ 行？\r\n\r\n	row
+ 项异常	Anomaly
+(不设置)	Never (let me set them)
+(未选择)	Unchosen
+(模板没有命名字段)	(Template has no named fields)
+(获取失败)	Loading Failed
+(默认)	Default
+1  客户选择	1  Customer Selection
+1. 首次使用：进入“客户与模板管理”，新增客户，再为客户新增标签方案。方案中绑定 Excel、\r\n	1. First-time use: Go to "Customer and Template Management," add a new customer, and then add a tag scheme for the customer. Bind Excel in the plan,
+2  模板选择	2  Template Selection
+2. 日常打印：在“首页”或顶部“快速选择客户”选中客户，进入该客户的模板卡片页，点击“打印”\r\n	2. Daily printing: Select the customer on the "Home" page or in the "Quick Customer Selection" at the top, enter the template card page for that customer, and click "Print."
+3  开始打印	3  Start Printing
+3. “常用标签”：在模板卡片右上角点击 ☆，即可把“客户 + 模板”加入常用标签。\r\n	3. "Frequently Used Tags": Click ☆ in the top-right corner of the template card to add "Customer + Template" to Frequently Used Tags.
+4. “打印日志”：查看每次打印的客户、方案、模板、Excel、勾选行、实际份数、操作员与结果。\r\n	4. "Print Log": View the customer, plan, template, Excel file, selected rows, actual number of copies, operator, and result for each print job.
+5. “配置备份 / 恢复”：导出、导入软件配置；只包含本软件的配置，不包含 Excel、模板等业务文件。\r\n\r\n	5. "Configuration Backup/Restore": Export and import software configurations; only includes the configurations of this software, excluding business files such as Excel and templates.
+BarTender 启动	BarTender Startup
+BarTender 启动失败：	BarTender failed to start:
+BarTender 启动超时。	BarTender startup timed out.
+BarTender 打印调用没有返回任务状态。	The BarTender print call did not return a task status.
+BarTender 操作失败。	BarTender operation failed.
+BarTender 操作超时	BarTender Operation Timed Out
+BarTender 操作超时。	BarTender operation timed out.
+BarTender 未启动或未安装：\r\n	BarTender is not running or not installed:
+BarTender 未返回结果文件（status=	BarTender did not return a result file (status=
+BarTender 桥接启动失败：	BarTender Bridge startup failed:
+BarTender 桥接脚本已退出。	The BarTender Bridge script has exited.
+BarTender 模板 (*.btw)|*.btw|所有文件 (*.*)|*.*	BarTender Template (*.btw)|*.btw|All Files (*.*)|*.*
+BarTender 模板文件不存在：	BarTender template file does not exist:
+BarTender 模板路径不存在，请重新选择。	The BarTender template path does not exist. Please select again.
+BarTender 没有生成缩略图	BarTender did not generate a thumbnail
+BarTender 没有生成预览图片。	BarTender did not generate a preview image.
+BarTender 没有生成预览图片：\r\n	BarTender did not generate a preview image:
+CSV 文件 (*.csv)|*.csv	CSV File (*.csv)|*.csv
+D:\\Soft\\标签打印工具\\App.xml	D:\\Soft\\Label Printing Tool\\App.xml
+Excel 中无此列	This column does not exist in Excel
+Excel 原值为	Excel original value is
+Excel 数据库 (*.xlsx;*.xls;*.xlsm)|*.xlsx;*.xls;*.xlsm|所有文件 (*.*)|*.*	Excel Database (*.xlsx;*.xls;*.xlsm)|*.xlsx;*.xls;*.xlsm|All Files (*.*)|*.*
+Excel 数据库文件不存在：	Excel database file does not exist:
+Excel 数据库没有可预览的数据行。	The Excel database has no data rows to preview.
+Excel 数据库没有数据行	The Excel database has no data rows
+Excel 数据库路径不存在，请重新选择。	The Excel database path does not exist. Please select again.
+Excel 文件 (*.xlsx;*.xls;*.xlsm)|*.xlsx;*.xls;*.xlsm|所有文件 (*.*)|*.*	Excel Files (*.xlsx;*.xls;*.xlsm)|*.xlsx;*.xls;*.xlsm|All Files (*.*)|*.*
+Excel 文件不可读：	Excel file is unreadable:
+Excel 文件不存在：\r\n	Excel file does not exist:
+Excel 文件当前不可读或被其他程序独占占用，请关闭 Excel 后重试。	The Excel file is currently unreadable or exclusively occupied by another program. Please close Excel and try again.
+Excel 文件正在被 Excel/WPS 占用，请关闭 Excel 后重试。	The Excel file is currently in use by Excel/WPS. Please close Excel and try again.
+Excel 被占用	Excel is busy
+Excel 被占用，请关闭 Excel 后重试	Excel is in use. Please close Excel and try again.
+Excel 路径	Excel Path
+Excel缺失	Excel is missing
+PDF 文档 (*.pdf)|*.pdf	PDF Document (*.pdf)|*.pdf
+PNG 图片 (*.png)|*.png	PNG Image (*.png)|*.png
+Windows 打印队列中没有检测到新的打印任务（BarTender PrintOut 返回 	No new print jobs detected in the Windows print queue (BarTender PrintOut returns
+Zebra 打印浓度（0-30）。选择 Zebra 打印机后会自动读取打印机当前浓度；也可以手工选择，打印时会写入打印机。	Zebra print density (0-30). After selecting the Zebra printer, the printer's current print density will be read automatically. You can also select it manually, and it will be written to the printer during printing.
+Zebra 打印速度（ips）。选择 Zebra 打印机后会自动读取打印机当前速度；也可以手工选择，打印时会写入打印机。	Zebra print speed (ips). After selecting a Zebra printer, the printer's current speed will be read automatically. You can also select it manually, and it will be written to the printer during printing.
+_预览.pdf	Preview PDF
+_预览.png	_Preview.png
+”及其所有标签方案配置。\r\n\r\n只删除本软件的配置，不会删除 Excel 和模板文件。\r\n确定继续吗？	" and all its label scheme configurations.\r\n\r\nOnly the configuration of this software will be deleted, and the Excel and template files will not be deleted.\r\nAre you sure you want to continue?
+”后，	後ろ
+”已经存在。	already exists.
+”的配置。\r\n不会删除 Excel、模板和原始数据文件。\r\n确定继续吗？	Configuration of "".\r\nExcel, templates, and raw data files will not be deleted.\r\nAre you sure you want to continue?
+• “打印勾选”下方有“试打 1 张”按钮：直接打印当前预览行 1 份、1 张，不弹确认框，不受弹窗设置和未映射字段提示影响；失败原因只写状态栏和日志。\r\n	• Below "Print Selected" is the "Print 1 Test Page" button: Directly prints 1 copy, 1 sheet of the currently previewed line, without displaying a confirmation dialog. This action is not affected by pop-up settings or unmapped field prompts. Failure reasons are only recorded in the status bar and log.
+• “打印工具”无需客户和方案：进入后直接选择 Excel 数据和 BarTender 模板即可临时打印；\r\n	• The "Print Tool" does not require a customer or a project: After entering, simply select the Excel data and the BarTender template to print temporarily.
+• 主色为与表格表头一致的两种雅致灰；绿色表示正常，橙色表示警告，红色表示异常。\r\n	• The main colors are two elegant shades of gray that match the table header; green indicates normal, orange indicates a warning, and red indicates an anomaly.
+• 列表中手动修改的打印份数、勾选、搜索筛选、表头拖动、列宽、隐藏列、排序等均为临时界面操作，\r\n	• Manual modifications to the list, such as the number of copies to print, checkboxes, search filters, dragging column headers, column widths, hiding columns, sorting, etc., are all temporary interface operations.
+• 单选模式最多勾选 1 行；多选模式可同时勾选多行；全选/取消全选只在多选时可用。\r\n	• In single-selection mode, you can select up to 1 row; in multiple-selection mode, you can select multiple rows at the same time; "Select All"/"Deselect All" is only available in multiple-selection mode.
+• 参数、映射、列设置修改后保存即生效；打印工作区使用该方案最后一次保存的配置。\r\n\r\n	• Changes to parameters, mappings, and column settings take effect upon saving; the print workspace uses the last-saved configuration of the scheme.
+• 在“客户与模板管理”中可拖动客户行调整客户顺序，也可拖动方案卡片调整同一客户内方案顺序；\r\n	• In "Client and Template Management," you can drag client rows to adjust the order of clients, and you can also drag plan cards to adjust the order of plans within the same client.
+• 客户绑定、路径、打印机、字段映射、常用标签、日志等软件自身配置，\r\n	• Software-specific configurations such as customer binding, paths, printers, field mapping, common labels, logs, etc.,
+• 客户配置保存在程序目录 Config\\manager.xml；每个方案另有独立配置文件。\r\n	• Client configurations are stored in the program directory Config\\manager.xml; each plan has its own separate configuration file.
+• 工作区沿用原标签打印工具：默认份数每次启动为 1；勾选行份数为空或无效时按默认份数（默认 1 张）打印，默认份数停用时按 1 张打印。\r\n	• The workspace continues to use the original label printing tool: The default number of copies is 1 each time it is started; when the number of copies in the row is empty or invalid, print according to the default number of copies (default 1 copy); when the default number of copies is disabled, print 1 copy.
+• 左侧导航：首页、常用标签、打印工具、客户与模板管理、打印日志、配置备份 / 恢复。\r\n	• Left navigation: Home, Common Tabs, Print Tools, Customer and Template Management, Print Log, Configuration Backup/Restore.
+• 弹窗设置分无弹窗、确认打印、全部弹窗；份数无效时不再阻断，按默认份数或 1 张打印。\r\n	• Pop-up settings include no pop-ups, confirm print, and all pop-ups. When the number of copies is invalid, the process will no longer be interrupted, and printing will proceed with the default number of copies or 1 copy.
+• 打印工作区使用本次打开的临时会话副本；每次重新选择客户/模板或重新导入 Excel 时，\r\n	• The Print Workspace uses a temporary session copy opened at this time; each time you reselect a client/template or re-import Excel,
+• 批量打印中途打印机停止且已有部分成功：弹窗显示已完成张数和剩余张数；选择“是”从下一条未完成行继续，选择“否”停止。\r\n	• If the printer stops midway through batch printing and some pages have already been successfully printed: A pop-up window will display the number of pages completed and the number of pages remaining. Select "Yes" to continue from the next unfinished page, or select "No" to stop.
+• 未激活时提供 7 天试用，从本系统第一次启动的日期起计算。\r\n	• A 7-day trial is available when the system is not activated, starting from the date the system is first started.
+• 管理页面中的“删除客户/删除方案”只删除本软件配置，不删除原始 Excel 和模板文件。\r\n\r\n	• "Delete Client/Delete Plan" in the Management page only deletes the configuration of this software, not the original Excel and template files.
+• 预览只读当前所选行；0 行勾选时仅预览，不打印；打印只打印已勾选行。\r\n	• Preview only the currently selected row in read-only mode; when 0 rows are selected, only preview without printing; printing will only print the selected rows.
+• 点击窗口底部授权状态或“设置 → 软件激活”可查看本机机器码并输入激活码。\r\n	• Click on the license status at the bottom of the window or go to "Settings → Software Activation" to view the machine code of this computer and enter the activation code.
+• 激活码与电脑绑定，到期后按激活状态继续使用。\r\n\r\n	• The activation code is linked to the computer. After expiration, continue to use it based on the activation status.
+• 每次保存会保留上一版配置备份。路径失效时，在管理页重新选择 Excel/模板即可，\r\n	• Each time you save, a backup of the previous version of the configuration is retained. If the path is invalid, simply reselect the Excel file/template on the management page.
+• 软件全程只读取客户 Excel 数据库和 BarTender 模板，不修改、不覆盖、不回写原文件，也不写入模板。\r\n	• Throughout the process, the software only reads the customer's Excel database and BarTender templates. It does not modify, overwrite, or write back to the original files, nor does it write to the templates.
+• 试用期内打印、管理、预览、备份等功能均可使用；试用结束后必须先激活才能继续使用。\r\n	• During the trial period, functions such as printing, management, preview, and backup are all available. After the trial period ends, activation is required to continue using these functions.
+• 模板不存在、Excel 不可读、打印机异常等会阻断打印；字段不匹配可确认后继续；勾选行份数无效时按默认份数（停用默认则按 1 张）打印。\r\n\r\n	• Printing will be interrupted if the template does not exist, Excel is unreadable, or there is a printer error, etc. Printing can continue after confirming field mismatches. If the number of copies selected for a row is invalid, the default number of copies will be used (if the default is disabled, 1 copy will be printed).
+← 返回模板选择	← Back to Template Selection
+↑ 上移	Move Up
+↓ 下移	Move Down
+◀ 上一行	Previous row
+← 返回首页	←
+。\r\n请点击窗口底部「激活」按钮，查看机器码并输入激活码后再打印。	。\r\nPlease click the "Activate" button at the bottom of the window to view the machine code and enter the activation code before printing.
+」的宽度必须是 30 到 800 之间的整数。	The width of "" must be an integer between 30 and 800.
+」的方案「	"The Program"
+」，无法生成缩略图。\r\n	Thumbnail cannot be generated.
+」；Excel / 模板只读，不写回原文件。	"; Excel/template is read-only and does not write back to the original file.
+。请先处理打印机异常再打印。	. Please resolve the printer error before printing.
+一、系统怎么用\r\n	I. How to Use the System
+上传数据路径	Upload Data Path
+下一行 ▶	next in line
+」，已阻止打印。\r\n\r\n	Printing has been blocked.
+。点击查看本机机器码和激活状态。	. Click to view the machine code and activation status of this device.
+三、配置和恢复\r\n	III. Configuration and Recovery
+下移	Move Down
+下方数据表已悬浮\r\n可在悬浮窗顶部筛选栏处拖动，点击“悬浮”恢复停靠	The data table below is floating\r\nYou can drag the filter bar at the top of the floating window and click "Float" to restore docking
+下载数据文件	Download Data File
+上移	Move Up
+临时打印（未绑定方案）	Temporary Printing (Unbound Plan)
+临时打印（未选择客户）	Temporary Print (No Customer Selected)
+主配置 · 上一版	Main Configuration · Previous Version
+主界面显示	Home Screen Display
+之前已完成：	Previously completed:
+临时修改将被丢弃	Temporary changes will be discarded
+今天	Today
+二、工作区打印规则\r\n	II. Printing Rules for Work Areas
+二维码资源未加载，请直接添加以上微信。	The QR code resource has not been loaded. Please add the WeChat ID above directly.
+从未使用	Never used
+五、界面\r\n	V. Interface
+仅悬浮标签预览时可用：按当前标签的宽高比调整悬浮窗大小。	Available only when previewing floating labels: Resize the floating window according to the aspect ratio of the current label.
+之前已成功：	Previously successful:
+以下已勾选行存在未填写的模板数据源：\r\n	The following checked rows have unfilled template data sources:
+保存	Save
+使用频率最高	Most frequently used
+保存分组失败：	group save failed
+保存客户分组失败：	Failed to save customer group:
+保存客户配置失败: 	Failed to save client configuration:
+保存常用分组失败：	Failed to save common groups:
+使用说明.txt	Instructions for Use.txt
+保存常用标签失败：	Failed to save frequently used tags:
+会丢弃这些临时修改。\r\n是否继续？	These temporary changes will be discarded.\r\nDo you want to continue?
+保存批量设置失败：	Failed to save batch settings:
+保存方案失败：	Failed to save plan:
+保存方案配置失败 	Failed to save plan configuration
+保存设置失败: 	Save Options Failed
+保存分组顺序失败：	Failed to save group order:
+停止	Stop\\tF6
+停用	Disable
+全不选	Select none
+修改时间	Modified
+停用客户	Deactivate Customer
+停止当前批量打印：当前行完成后停止。	Stop Current Batch Print: Stops after the current line is completed.
+全选	Select all
+全部列	Full Column
+保存配置时自动保留上一版；自动备份最多保留 	Automatically retain the previous version when saving the configuration; automatically back up and retain up to
+保存缩略图失败: 	Failed to save thumbnail:
+全部弹窗	All Pop-ups
+全部时间	Full Time
+全部显示	Show All
+全选当前结果	Select All Current Results
+六、只读原则\r\n	VI. Read-Only Principle
+关闭	Close
+全部结果	Total Results
+共 	of
+其他错误	Other error
+关闭后，主界面不显示默认打印份数及启停按钮。	After turning off, the main interface does not display the default number of copies to be printed and the start/stop button.
+全部分组	All Groups
+写入打印日志出错: 	Error writing to print log:
+关闭时保存设置失败: 	Failed to save settings on close:
+冻结	Beku
+内存不足	Insufficient memory
+写入校验失败日志出错: 	Error writing to verification failure log:
+分组名称	Group name
+分组名称“	Group name
+冻结列在打印工作区横向滚动时保持不动。此处的设置保存到方案；工作区里的临时拖动仍只在本次会话有效。	Frozen columns remain stationary when scrolling horizontally in the print workspace. The settings here are saved to the scenario; temporary dragging in the workspace is still only valid for this session.
+分组名称可以自定义，例如：成品、配件。\r\n	Group names can be customized, for example: finished products, accessories.
+切换到其他 Excel 文件	Switch to another Excel file
+写入打印日志失败: 	Failed to write to print log:
+切换工作表	Switch Worksheets
+列「	Stockie columns
+列名	Column Name
+分组	Group
+切换左上角默认打印份数的启用/停用状态；按钮会显示当前状态。停用后，只使用列表中的有效打印份数；空白或无效的勾选行会在打印前被阻止。	Toggle the enabled/disabled status of the default number of copies to be printed in the top-left corner; the button will display the current status. When disabled, only the valid number of copies in the list will be used; blank or invalid checked rows will be blocked before printing.
+列设置(	Column Structure
+列宽自适应	Auto-fit Column Width
+列设置…	Column Structure
+列布局设置	Column Layout Settings
+删除分组“	Remove group
+删除客户	Delete customer?
+切换客户	Switch Customer
+删除常用分组“	Delete Common Group "
+分组管理	Group management
+删除方案文件失败: 	Failed to delete scenario file:
+删除方案	Delete scheme
+删除标签方案	Delete Tag Scheme
+刷新模板	Refresh templates
+删除分组	Remove group
+列顺序、宽度、隐藏和冻结设置已修改；保存后生效。	Column order, width, hide, and freeze settings have been modified; they will take effect after saving.
+刷新缩略图	Refresh Thumbnail
+剩余 	Tersisa
+刷新日志	Refresh Log
+勾选行 / 实际份数	Check Row / Actual Copies
+勾选模式	Selection Mode
+勾选要批量修改的方案，然后选择要修改的项目；没有选择“不修改”的项目才会被更新。	Select the plans to be modified in bulk, and then select the items to be modified; only items that are not selected as "Do not modify" will be updated.
+刷新预览	Reload Preview
+刷新缩略图失败：	Failed to refresh thumbnail:
+勾选需要在数据表中显示的列；取消勾选可隐藏不常用列。\r\n隐藏列不会影响打印（只要模板字段仍能映射到它）。	Select the columns to be displayed in the data table; deselect to hide infrequently used columns.\r\nHiding columns does not affect printing (as long as the template fields can still be mapped to them).
+匹配 	Matching
+加载设置失败: 	Failed to load settings:
+单选	Single Selection
+即将打印：\r\n	Printing soon:
+单选最多保留 1 行；多选可同时勾选多行，打印成功后自动清空。	For single selection, a maximum of 1 row can be retained; for multiple selection, multiple rows can be selected simultaneously, and they will be automatically cleared after successful printing.
+取消	Cancel
+原因：	Causes:
+压缩包中缺少 manager.xml，不是有效的配置备份。	The compressed package is missing manager.xml and is not a valid configuration backup.
+取消常用	Remove from Favorites
+卡纸	Paper is jammed
+另一个进程	Another process
+取消全选	Batalkan Semua Pilihan
+可用模板 	Macros available
+只看异常	View only exceptions
+只影响打印流程，不影响预览和勾选。	Only affects the printing process, not the preview and selection.
+可自定义，例如：成品、配件；留空为未分组。	Customizable, e.g., finished products, accessories; leave blank for ungrouped items.
+可选择已有分组，也可直接输入新分组名；留空表示“未分组”。	You can select an existing group or directly enter a new group name; leaving it blank means "Ungrouped."
+向左缩略图更小、每行更多；向右缩略图更大、每行更少。修改后立即保存。	Move the slider to the left for smaller thumbnails and more per row; move it to the right for larger thumbnails and fewer per row. Save immediately after making changes.
+名称	Name
+启用	Enable
+启用客户	Enable Clients?
+只打印当前预览行的 1 份、1 张样张；不弹确认框，不改变正式打印份数。	Print only 1 copy, 1 proof of the current preview line; do not display the confirmation dialog, and do not change the number of copies for formal printing.
+启用模板	Enable Template
+基本信息	Basic details
+启用该客户	Enable this customer
+四、授权和试用\r\n	IV. Authorization and Trial Use
+启用默认打印份数	Enable Default Number of Copies
+备注	Notes
+复制方案	Duplicate scheme
+填写完成后保存，系统自动校验并记忆。	Save after completing the form. The system will automatically verify and remember the information.
+备注：	Note:
+多选	Multiple-choice
+复制机器码	Copy Machine Code
+失败	Failed
+大小	size
+复制客户	Copy Customer
+失败位置：Excel 第 	Failure Location: Excel
+字段不匹配	Field mismatch
+备份文件	Backup file
+字段	Field
+字段映射	Fields Map
+字段映射…	Fields Map
+字段映射与列设置	Field Mapping and Column Settings
+字段匹配完成；保存后会写入方案并重新校验。	Field matching completed; after saving, it will be written to the plan and re-validated.
+失败原因	Failure Reason
+字段映射已修改；保存后生效。	Field mapping has been modified; changes will take effect after saving.
+字段映射：	Fields Map
+字段映射：保存时自动校验	Field Mapping: Automatic Validation on Save
+字段映射：Excel 已更改，请点击“测试加载 / 自动匹配”	Field Mapping: Excel has been changed. Please click "Test Load / Auto-Match."
+字段映射：未选择模板	Field Mapping: No Template Selected
+字段映射 	Fields Map
+字段映射：模板字段均未使用（	Field Mapping: No template fields are used (
+字段映射：尚未加载数据或模板	Field Mapping: Data or template has not been loaded
+字段映射：未找到需要映射的字段	Field Mapping: No fields to map found
+字段映射：模板已在外部打开，点击模板旁的 ↻ 重新读取	Field Mapping: The template is opened externally. Click ↻ next to the template to reload it.
+字段映射明细	Field Mapping Details
+字段映射：模板打开失败	Field Mapping: Failed to open template
+字段映射：模板已更改，请点击“测试加载 / 自动匹配”	Field Mapping: The template has been changed. Please click "Test Load / Auto-Match."
+字段映射：正在打开…	Field Mapping: Opening...
+字段映射：正在读取模板…	Field Mapping: Reading Template...
+客户	Customer
+客户分组	Contact Group
+字段映射：模板没有命名字段（按模板默认值打印）	Field Mapping: The template has no named fields (printed according to the template's default values)
+字段未全部映射	Not all fields are mapped
+存货编码	Internal Reference
+客户名称	Customer Name
+客户基本信息	Customer's basic information
+客户名称已存在，请确认是否重复。	The customer name already exists. Please confirm if it is a duplicate.
+客户列表	Clients Listing
+客户编码  	Customer X-Ref
+宽度（像素）	Width (pixels)
+客户编码已存在，请使用唯一编码。	The customer code already exists. Please use a unique code.
+客户编码	Customer X-Ref
+导入	Import
+导入失败：	Import failed
+客户总数	Total customers
+客户：	Client:
+对应 Excel 列	Corresponding Excel Column
+导入配置备份…	Import Configuration Backup...
+导入配置备份失败：	Failed to import configuration backup:
+导入将替换当前的客户、模板方案和打印设置配置。\r\n不会删除或修改 Excel、模板等业务文件。\r\n\r\n当前配置会先自动备份。确定继续吗？	The import will replace the current customer, template scheme, and print settings configuration.\r\nBusiness files such as Excel and templates will not be deleted or modified.\r\n\r\nThe current configuration will be automatically backed up first. Are you sure you want to continue?
+导出CSV	Exporter
+导出 PNG	Export PNG
+导出失败：	Export failed
+导出 PDF 失败：	PDF export failed:
+导出	Export
+导入配置	Import configration
+导出打印日志	Export Print Log
+导出配置备份失败：	Exporting configuration backup failed:
+导出配置备份	Export Configuration Backup
+导出 PDF	Export PDF
+导出配置备份…	Export Configuration Backup...
+导出配置	Export configurations
+导出预览图片失败：目标目录无写入权限。\r\n	Failed to export preview image: No write permission for the target directory.
+将删除标签方案“	The tag scheme "
+导出预览 PDF（测试打印 / 校对）	Export PDF Preview (Test Print / Proofreading)
+导出预览图片	Export Preview Image
+将删除客户“	The customer "
+尚未绑定 Excel 数据库	Excel database not yet linked
+导出日志失败：	Failed to export logs!
+尚未打印的行仍保持勾选，可根据需要再次打印。	Rows that have not been printed remain checked and can be printed again as needed.
+尚未选择 Excel 或模板，启用后方案将处于异常状态。\r\n仍要保存吗？	Neither Excel nor a template has been selected. The scenario will be in an abnormal state after activation.\r\nDo you still want to save?
+就绪	Ready
+尚未选择 Excel 数据库	Excel database not yet selected
+就绪 · 表格中的数据可直接修改（仅本次有效，不写入 Excel）	Ready · Data in the table can be modified directly (only valid for this session, not written to Excel)
+尚未选择 BarTender 模板	No BarTender template has been selected
+工作台	Workbench
+尺寸未设置	Dimensions not set
+已中断	Canceled
+已临时修改第 	Temporarily modified
+已停止	Stopped
+已停止打印	Printing stopped
+已停用客户：	Deactivated Customers:
+工作表	Worksheet
+已从旧版配置迁移: 	Migrated from legacy configuration:
+工作表：	Worksheet
+已保存客户信息：	Saved Customer Information:
+已停用：空/无效时按 1 张	Disabled: Press 1 when empty/invalid
+已删除客户配置：	Customer configuration deleted:
+已删除方案 · 上一版	Deleted Plan · Previous Version
+已删除标签方案配置：	Tag scheme configuration deleted:
+已刷新打印日志。	Print log has been refreshed.
+已停用左上角默认份数；空白/无效份数的勾选行将按 1 张打印。	The default number of copies in the upper-left corner has been disabled. Rows with blank/invalid numbers of copies will be printed as 1 copy.
+已加载 	Loaded
+已刷新标签方案缩略图：	Label scheme thumbnail refreshed:
+已停用（点击启用）	Disabled (Click to Enable)
+已加载客户「	Customer loaded「
+已保存标签方案：	Saved Label Scheme:
+已匹配	Matched
+已取消打印	Prints Aborted
+已启用客户：	Enabled Customers:
+已启用左上角默认份数；仅已勾选且列表份数为空/无效的行使用。	Default number of copies in the top-left corner has been enabled; only used for rows that are checked and have an empty/invalid number of copies in the list.
+已勾选的行中没有可打印的数据。	There is no printable data in the selected rows.
+已勾选且为空/无效时使用	Used when checked and empty/invalid
+已取消打印：模板字段未全部映射	Printing canceled: Not all template fields are mapped
+已复制标签方案：	Label scheme copied:
+已完成：	Finished:
+已启用（点击停用）	Enabled (Click to Disable)
+已复制客户配置：	Customer configuration copied:
+已勾选；列表份数为	Checked; Number of lists is
+已导入配置备份。	Configuration backup imported.
+已导入配置备份；导入前配置已保留在 	Configuration backup imported; the configuration before import has been retained in
+已导出打印日志：	Print log exported:
+已导出配置备份：	Configuration backup exported:
+已导出配置备份。	Configuration backup exported.
+已打开模板编辑器；保存后点击模板旁的 ↻ 刷新按钮重新读取。	The template editor has been opened. After saving, click the ↻ refresh button next to the template to reload it.
+已导出当前筛选的 	Exported the currently filtered
+已批量设置 	Batch settings applied
+已新增客户：	New customer added:
+已导出：	Exported
+已导出 PDF：	PDF exported:
+已设为默认方案：	Set as default plan:
+已读取打印机默认：	Printer default read:
+已激活永久	Permanently activated
+已用 Excel/WPS 打开文件；修改保存后请点击右侧的重新读取按钮。	The file has been opened in Excel/WPS. After making changes and saving, please click the "Reload" button on the right.
+已选 0 行 · 未加载数据	0 rows selected · No data loaded
+已调整客户顺序：	Customer order adjusted:
+已调整标签方案顺序：	Label scheme order adjusted:
+已激活至 	Activated until
+帮助说明	Help
+已选 	Selected
+常用标签分组管理	Common Tag Group Management
+常用标签	Favorites
+常用标签可以自定义分组，例如：高频、焊枪、配件。\r\n	Common tags can be customized into groups, such as: High-Frequency, Welding Torch, and Accessories.
+常用标签快捷打印	Quick Printing of Commonly Used Labels
+应用	Apply
+异常	Abnormal
+常用分组	Common Groups
+弹窗设置	Popup Settings
+已选 0 行，请先勾选要打印的行。	0 rows selected. Please select the rows to be printed first.
+当前分组下没有启用的标签方案。\r\n可以切换其他分组，或在“客户与模板管理”中调整方案分组。	There are no enabled tag schemes under the current group.\r\nYou can switch to another group or adjust the group of the scheme in "Customer and Template Management."
+常用 	Common Use(s)
+当前分组下还没有标签方案。\r\n可以切换其他分组，或在方案编辑的“分组”中选择这个分组。	There are no tag schemes under the current group.\r\nYou can switch to another group or select this group in the "Groups" section of the scheme editor.
+当前客户还没有可设置的标签方案。	The current customer does not have a label scheme that can be configured.
+当前勾选行的合计打印张数。	Total number of pages to be printed for the currently selected rows.
+当前常用分组下没有标签。\r\n可以切换其他分组，或右键卡片设置常用分组。	There are no tags in the current Favorites group.\r\nYou can switch to other groups, or right-click on the card to set up a frequently used group.
+当前客户：	Current Clients
+当前打印机不是 Zebra，速度/浓度不适用。	The current printer is not a Zebra printer, so speed/density settings are not applicable.
+当前模板：	Current Template:
+当前方案状态异常，已阻止打印	The current plan status is abnormal, and printing has been blocked.
+当前状态：	Current Status:
+当前无法试打：请确认模板、当前预览行和打印机。	Test print currently unavailable: Please check the template, the current preview line, and the printer.
+微信	WeChat
+当前方案状态异常，无法生成预览。	The current plan status is abnormal, and a preview cannot be generated.
+当前状态：已激活（有效期至 	Current Status: Activated (Valid until
+当前状态：已激活（永久有效）	Current Status: Activated (Permanently Valid)
+当前状态：未激活	Current Status: Not Activated
+待刷新缩略图	Thumbnail to be refreshed
+悬浮	Float
+成功	Success
+微信扫码添加	Add by scanning the WeChat QR code
+恢复客户默认	Restore Customer Defaults
+微信号 YourWeChatID 已复制	WeChat ID YourWeChatID has been copied
+恢复默认	Kembalikan ke default
+成功张数	Number of Successful Images
+所选打印机不是 Zebra 打印机	The selected printer is not a Zebra printer
+手动覆盖	Manually overridden
+所选打印机的 Windows 队列状态。	Windows queue status of the selected printer.
+成品	Finished Product
+打印中	Printing
+打印中断	Printing Interrupted
+所选打印机不是 Zebra 打印机，不能下发速度和浓度设置。	The selected printer is not a Zebra printer, and the speed and darkness settings cannot be applied.
+打印	Print
+打印中断：已成功 	Print Interrupted: Successful
+打印中断 - 是否继续打印	Print Interrupted - Continue Printing?
+打印份数	Number Of Copy
+打印中断。\r\n	Printing interrupted.
+打印出错：	Printing error
+打印出错：\r\n	Printing error
+打印前检查未通过。	Pre-print check failed.
+打印勾选	Print Selection
+打印勾选 (0)	Print Checkmarks (0)
+打印前检查未通过：\r\n	Pre-print check failed:
+打印完成：	Print Completion
+打印勾选 (	Print Checkmark (
+打印工具	Print Tool
+打印任务没有返回结果。	The print job returned no results.
+打印工作区 · 	Print Workspace ·
+打印工具：请选择 Excel 数据和 BarTender 模板；不绑定客户和方案，不写回原文件。	Printing Tool: Please select Excel data and BarTender template; do not link customers and solutions, and do not write back to the original file.
+打印已中断。\r\n	Printing interrupted.
+打印失败：打印任务没有返回结果。	Print failed: The print job did not return a result.
+打印已阻止：	Printing blocked:
+打印已停止：已成功 	Printing stopped: Successful
+打印已停止：已完成 	Printing Stopped: Completed
+打印完成。\r\n共 	Printing complete.\r\nTotal
+打印张数	Print count
+打印已停止	Printing stopped
+打印所有勾选的行；每行份数优先取列表中的有效份数，已勾选且为空/无效时才使用默认份数。	Print all selected rows; for each row, prioritize the valid number of copies in the list, and only use the default number of copies when the row is selected but empty/invalid.
+打印日志	Print Log
+打印已停止。\r\n已完成 	Printing has stopped.\r\nCompleted
+打印日志_	Print Log_
+打印时使用的打印机。	The printer used for printing.
+打印机	Printer
+打印机  	Printer
+打印机  未设默认，打印时可选择	Printer  No default set; can be selected when printing
+打印机  未设默认，打印可选	Printer  No default set, printing optional
+打印机不是 TCP/IP 网络端口，无法自动读取默认速度/浓度	The printer is not a TCP/IP network port and cannot automatically read the default speed/density.
+打印机当前状态：暂停。请在打印机队列中恢复打印后再试。	Current printer status: paused. Please resume printing in the printer queue and try again.
+打印机当前设置	Printer < 27 > s Current Setting
+打印机当前状态：	Current Printer Status:
+打印机当前状态异常：	Printer current status abnormal:
+打印机错误	Printer error
+打印机错误 (	Printer error
+打印机：	Printer:
+打印机当前状态：卡纸。请清除卡纸后再打印。	Current printer status: Paper jam. Please clear the paper jam before printing.
+打印机当前状态：脱机。请检查打印机电源、数据线/网络以及打印队列，处理后再打印。	Current printer status: Offline. Please check the printer's power supply, data cable/network, and print queue, and resolve any issues before printing.
+打印机当前状态：缺纸。请安装标签纸/纸张并确认纸张设置后再打印。	Current printer status: Out of paper. Please install label paper/paper and confirm the paper settings before printing.
+打印概览：打印张数	Printing Overview: Number of Prints
+打印概览	Print Overview
+打印机驱动异常或所选打印机不可用：\r\n	Printer driver error or selected printer unavailable:
+打印浓度	Print Density
+打印浓度已选择：	Print Density Selected:
+打印概览：选中行数	Print Overview: Number of Rows Selected
+打印设置	Print Settings
+打印机没有返回 	Printer not returned
+打印速度	Print speed
+打印速度已选择：	Selected Print Speed:
+打开 Excel	Open Excel
+打开使用说明。	Open the instructions for use.
+打开使用说明文件	Open the instruction manual
+打开 Excel 编辑	Open Excel Editor
+打印驱动	Print Driver
+打开模板失败	Failed to open template
+打开模板失败：\r\n	Failed to open template:
+打开模板编辑	Open Template Editor
+打印行为	Printing Behavior
+打开模板编辑器失败	Failed to open template editor
+批量设置	Batch Settings
+批量设置 (	Bulk Settings
+批量启用，待重新校验	Batch enabled, pending re-verification
+批量设置方案	Batch Setting Plan
+找不到使用说明文件。	Instruction manual not found.
+找不到 BarTender 桥接脚本：	BarTender Bridge script not found:
+打开配置目录	Open Configuration Directory
+拖动行可调整顺序	Drag rows to adjust the order
+排序	Sort
+按住卡片拖动可调整标签方案的前后顺序	Press and drag the card to adjust the order of the tag schemes.
+授权状态已更新。	Authorization status has been updated.
+拒绝	Reject
+把模板里的字段对应到数据列。同名会自动匹配。	Map the fields in the template to the data columns. Fields with the same name will be automatically matched.
+按名称自动匹配	Auto-match by name
+搜索	Search
+把鼠标悬停在界面上的按钮上，也可以看到简要提示。	You can also see a brief tooltip by hovering the mouse over the buttons on the interface.
+搜索日志	Search Data
+搜索模板	Search for a template
+搜索客户编码 / 名称	Search Customer Code / Name
+操作出错：\r\n	Operation failed
+操作员	Operator seat
+搜索客户编码或名称，双击客户行进入模板卡片页。	Search for the customer code or name, and double-click the customer row to enter the template card page.
+搜索所有列（空格分隔多个关键词）	Search all columns (separate multiple keywords with spaces)
+收藏的客户 + 模板会出现在这里；右键卡片可设置常用分组；点击“打印”直接加载对应 Excel、模板和打印机。	Saved customers + templates will appear here. Right-click on the card to set up frequently used groups. Click "Print" to directly load the corresponding Excel file, template, and printer.
+数据与打印设置	Data and Printing Settings
+放大标签预览。	Enlarge label preview.
+数据库	Database
+数据源	Data source
+数据或模板正在加载，请稍候再打印。	Data or template is loading. Please wait a moment before printing.
+数据源  	Data source
+数据与打印设置已悬浮\r\n可在悬浮窗标题处拖动，点击“悬浮”恢复停靠	Data and print settings are floating\r\nYou can drag the floating window by its title and click "Float" to restore docking.
+放大预览	Bigger Preview
+数据源、模板与打印参数	Data Sources, Templates, and Print Parameters
+新增	New
+数据表与勾选	Data Table and Checkmarks
+数据未填写	Data not filled in
+新增标签方案	Add New Tag Scheme
+方案 · 上一版	Plan · Previous Version
+新复制的方案，待校验	Newly copied scenario, to be validated
+方案分组	Plan Grouping
+数据源  未设置	Data Source  Not Set
+新增客户	Add New Client
+方案已停用	Plan disabled
+方案名称	Protocol Name
+方案：	Protocol:
+无弹窗	Without popup
+方案状态异常	Plan status exception
+方案状态为「	Program status is "
+无法与 BarTender 桥接脚本通信：	Unable to communicate with the BarTender Bridge script:
+无法创建程序数据目录：\r\n	Unable to create program data directory:
+无法向 Zebra 打印机发送速度和浓度设置。	Unable to send speed and darkness settings to the Zebra printer.
+无法取得打印机端口	Unable to obtain printer port
+无法启动 BarTender 桥接：	Unable to start BarTender Bridge:
+新标签方案	New Label Scheme
+无法创建 Zebra 设置打印任务。	Unable to create Zebra settings print job.
+无法打印	Isn't printing
+无法开始 Zebra 设置打印任务。	Unable to start Zebra Setup Print Job.
+无法启动 BarTender	Unable to launch BarTender
+无法打开 Excel 文件：\r\n	Unable to open Excel file:
+无法打开使用说明文件：\r\n	Unable to open the instruction manual:
+无法打开打印机：	Unable to open printer:
+无法读取	Unable to read on
+无法生成预览\r\n\r\n	Unable to generate preview
+无法打印页面	Unable to print page
+无法读取 BarTender 返回结果：	Unable to read BarTender return result:
+无法打开 BarTender 模板编辑器。\r\n请确认本机已安装 BarTender，且 .btw 文件已关联到 BarTender。	Unable to open the BarTender Template Editor.\r\nPlease confirm that BarTender is installed on this computer and that the .btw file is associated with BarTender.
+无法读取 Excel 文件：	Unable to read Excel file:
+无法读取 Excel 文件：\r\n	Unable to read Excel file:
+无法读取打印机状态：	Unable to read printer status:
+无碳粉	No toner
+无法读取打印机状态。	Unable to read printer status.
+无法连接打印机网络端口	Unable to connect to the printer's network port
+无法把速度/浓度写入 Zebra 打印机：	Unable to write speed/concentration to Zebra printer:
+无需客户和方案，直接选择 Excel 数据与 BarTender 模板即可临时打印。	No need for customers and solutions; simply select Excel data and a BarTender template for ad-hoc printing.
+时间	Time
+时间,	Time
+显示 	Display
+是否继续打印剩余内容？	Continue printing the remaining content?
+是：保留勾选\r\n否：取消全部勾选\r\n取消：不放弃清空筛选	Yes: Keep checked\r\nNo: Uncheck all\r\nCancel: Do not abandon clearing the filters
+显示 / 隐藏列…	Show/Hide columns
+无需映射	No mapping required
+暂停	&Pause\\tF5
+时间,操作员,模板,模板路径,Excel文件,工作表,打印机,勾选行(Excel行号),每行实际份数,总行数,总张数,已打印行数,已打印张数,结果,失败原因,客户,客户编码,方案	Time, Operator, Template, Template Path, Excel File, Worksheet, Printer, Checked Rows (Excel Row Numbers), Actual Copies Per Row, Total Number of Rows, Total Number of Sheets, Number of Rows Printed, Number of Sheets Printed, Result, Reason for Failure, Customer, Customer Code, Program
+显示全部列	Show All Columns
+显示或隐藏数据表中的列。表头也可以直接拖拽排序。	Show or hide columns in the data table. The table header can also be directly dragged and sorted.
+暂无客户	No customers yet
+显示	Display
+最近使用	Most Recently Used
+最近7天	Last 7 days
+显示默认打印份数设置	Show Default Number of Copies Setting
+有勾选行未填写有效打印份数，将按 1 张打印。	If a checked row does not have a valid number of copies entered, it will be printed as 1 copy.
+最近30天	Last 30 days
+未分组	Not Grouped
+服务器未知	Unknown server
+显示 / 隐藏列	Show/Hide columns
+未启用	Not enabled
+未填写	Not filled
+未命名客户	Unnamed Customer
+未安装	Not Installed
+未填写（默认份数未启用）	Not entered (default number of copies not enabled)
+未找到	not found
+未分组  ·  	Not Grouped
+未加载数据	No data loaded.
+未激活	Unactivated
+未找到打印机队列：	Printer queue not found:
+未打开 Excel	Excel is not open
+未能打开 BarTender 模板编辑器，请检查 BarTender 是否已安装。	Failed to open the BarTender Template Editor. Please check if BarTender is installed.
+未校验	Unchecked
+未匹配	Unmatched
+未选择打印机	No Printer Selected
+未识别客户	Unidentified customer
+未找到所选打印机。	The selected printer was not found.
+未知错误	Unknown error
+未能自动读取打印机默认速度/浓度，可手工选择。	Failed to automatically read the printer's default speed/density. You can select it manually.
+未配置	Not configured
+未返回结果文件	No result file returned
+权限	Permissions
+本批共：	Total in this batch:
+本机机器码（复制后发给供应商）	Device Machine Code (Copy and send to supplier)
+机器码已复制到剪贴板。	The machine code has been copied to the clipboard.
+机器码已复制到剪贴板，请发给供应商。	The machine code has been copied to the clipboard. Please send it to the supplier.
+机盖打开	Hood open
+未选择	Unchosen
+标签打印管理系统	Label Print Management System
+标签打印管理系统 	Label Printing Management System
+标签打印工具	Label Print Tool
+标签打印管理系统 V3.0	Label Print Management System V3.0
+查看模板字段与 Excel 列的完整对应关系，未匹配项会标红。	View the complete mapping between template fields and Excel columns. Unmatched items will be highlighted in red.
+标签打印管理系统_配置备份_	Label Printing Management System_Configuration Backup_
+标签打印管理系统使用帮助	Label Printing Management System User Guide
+标签方案	Tagging Scheme
+查看明细	View Details
+标签模板预览	Label Template Preview
+标签预览	Label Preview
+桥接启动	Bridge Start
+校验未通过	Verification failed
+桥接脚本已退出	Bridge script has exited
+模板字段	Template Fields
+模板分组	Template Grouping
+标签预览已悬浮\r\n可在悬浮窗中拖动预览，点击“悬浮”恢复停靠	Tag preview is floating\r\nYou can drag the preview in the floating window and click "Float" to resume docking
+模板	Template
+模板字段尚未全部映射：\r\n	Not all template fields have been mapped:
+模板尚未成功打开。\r\n请等待模板加载完成，或点击「刷新预览」后再打印。	The template has not been opened successfully.\r\nPlease wait for the template to finish loading, or click "Refresh Preview" before printing.
+模板已在 BarTender 中打开，保存后点击模板旁的 ↻ 刷新按钮重新读取	The template is already open in BarTender. After saving, click the ↻ refresh button next to the template to reload it.
+模板字段缺失或命名不一致：\r\n	Template fields are missing or inconsistently named:
+模板已在 BarTender 中打开，保存后点击模板旁的 ↻ 刷新按钮重新读取。	The template is already open in BarTender. After saving, click the ↻ Refresh button next to the template to reload it.
+模板已打开：	Template opened:
+模板尚未打开，或打开失败	The template has not been opened or failed to open
+模板字段 → 数据列（选「不设置」则保留模板默认值）。标注「模板未使用」的字段不会阻止打印。	Template Field → Data Column (Select "Do Not Set" to retain the template's default value). Fields marked "Template not used" will not prevent printing.
+模板打开失败：	Failed to open template:
+模板文件不存在或已被移动：\r\n	Template file does not exist or has been moved:
+模板方案	Template Plan
+模板字段与 Excel 列的对应关系。未匹配的已使用字段用红色显示，模板未使用字段用灰色显示。\r\n模板：	Correspondence between template fields and Excel columns. Unmatched used fields are shown in red, and fields not used in the template are shown in gray.\r\nTemplate:
+模板未使用	Template not used
+模板打开失败：\r\n	Failed to open template:
+模板缺失	Template missing
+模板无法打开，可能尚未保存或正在 BarTender 编辑器中占用：\r\n	The template cannot be opened. It may not have been saved or is currently in use in the BarTender Editor:
+模板预览 · 字段映射 	Template Preview · Field Mapping
+模板文件不存在：\r\n	Template file does not exists!
+模板预览 · 正在校验配置	Template Preview · Verifying Configuration
+模板预览 · 状态：	Template Preview · Status:
+模板路径	template_path
+模板：	Macros:
+正在使用	Active
+模板没有命名字段，将按模板默认值打印	The template has no named fields and will be printed according to the template default values.
+正在停止：当前行完成后停止…	Stopping: Stopping after the current line is completed...
+正在打印，请先等待打印完成或点击“停止”。	Printing in progress. Please wait for printing to finish or click "Stop."
+正在准备打印…	Preparing to print...
+正在准备打开模板编辑器…	Preparing to open the template editor...
+正在打印，请等打印完成后再关闭。	Printing in progress. Please wait until printing is complete before closing.
+正在打开模板…	Opening template...
+正在校验绑定，请稍候…	Verifying binding, please wait...
+正在打印… 	Printing
+正在继续打印剩余 	Continuing to print the remaining
+正在继续打印… 	Printing in progress...
+正在试打当前预览行（1 份、1 张）…	Test printing the current preview page (1 copy, 1 sheet)…
+正在生成预览（第 	Generating preview (Page
+正在读取 Excel（不触发公式重算）…	Reading Excel (without triggering formula recalculation)...
+正常	Normal
+正在读取打印机默认参数，请稍候再打印。	Reading printer default parameters. Please wait to print.
+正在读取打印机默认速度/浓度…	Reading printer default speed/density...
+正在读取模板…	Reading template...
+每行 	Per row
+正在重新读取模板…	Reloading template...
+正在打印：第 	Printing: Page
+步骤：1）点「复制机器码」发给供应商；2）收到激活码后粘贴到下方；3）点「激活」。	Steps: 1) Click "Copy Machine Code" and send it to the supplier; 2) Once you receive the activation code, paste it below; 3) Click "Activate."
+没有匹配的模板方案。	No matching template scheme.
+没有匹配的数据行	No matching data rows
+没有可用的数据，请先打开 Excel。	No data available. Please open Excel first.
+没有打印队列	No print queue
+每行 N 个	N per row
+没有找到「使用说明.txt」。\r\n\r\n	"Instructions.txt" not found.
+每行 — 个	— per row
+没有可渲染的数据行	No data rows to render
+没有生成预览	No preview generated
+没有找到表头行。请确认 Excel 第一行是列名。	No header row found. Please confirm that the first row in Excel contains the column names.
+浓度 	Concentration
+测试加载 / 自动匹配	Test Loading / Auto-Matching
+没有同时匹配客户名称、客户编码或模板方案的常用标签。	There are no common labels that match the customer name, customer code, or template scheme at the same time.
+浓度读取失败：	Concentration reading failed:
+没有读取结果	No results read
+清理旧自动备份失败 	Failed to clean up old automatic backups
+清理自动备份失败: 	Failed to clean up automatic backups:
+清理旧打印日志失败: 	Failed to clear old print logs:
+清除	Clear
+激活成功！	Complete Activation
+清空筛选条件后，是否保留当前已勾选的 	After clearing the filter criteria, do you want to keep the currently selected items?
+激活码	ACTIVATION CODE:
+激活、换机、售后支持请联系：	For activation, device replacement, and after-sales support, please contact:
+激活失败：	Activation failed.
+激活	Aktivasi
+激活码已过期（有效期至 	The activation code has expired (valid until
+激活码无法识别	Activation code cannot be recognized
+激活码有效期格式不正确	Invalid activation code expiration date format
+激活码无效（签名不匹配）	Invalid activation code (signature mismatch)
+激活码有效，但保存失败：	Activation code is valid, but saving failed:
+清空筛选	Clear filters
+激活码与这台电脑绑定；更换硬件或重装系统后需要重新获取激活码。	The activation code is linked to this computer. You will need to obtain a new activation code after replacing hardware or reinstalling the operating system.
+激活码格式不正确	Invalid activation code format
+点击查看本机机器码并输入激活码。	Click to view the machine code of this device and enter the activation code.
+激活码内容不正确	Incorrect activation code
+点击模板卡片勾选，可一次选择多个	Click to select template cards. You can select multiple cards at once.
+点击整格即可勾选或取消	Click the entire cell to check or uncheck
+状态未知	Unknown state
+状态：	Status:
+点击微信号可复制	Click on the WeChat ID to copy it
+状态：—	State
+状态：无法读取	Status: Unreadable
+状态	Status
+生成缩略图失败 	Failed to generate thumbnail
+用 BarTender 打开当前模板进行编辑。保存后点击旁边的 ↻ 按钮重新读取模板。	Open the current template with BarTender for editing. After saving, click the ↻ button next to it to reload the template.
+用 Excel/WPS 直接打开当前 Excel 文件进行修改。保存后请点击右侧的「重新读取」按钮。	Open the current Excel file directly with Excel/WPS to make changes. After saving, please click the "Reload" button on the right.
+状态：检测中…	Status: Checking...
+用户停止打印。	The user stopped printing.
+第 	No.
+确定	OK
+程序发生错误：\r\n	Program error:
+管理/新增分组	Manage/Add Groups
+管理客户 / 模板	Manage Customers / Templates
+管理常用标签	Manage Common Tags
+系统正常	System normal.
+简体中文	zh_CN
+确认打印	Confirm Print
+结果	Results
+纸张不足	Insufficient paper
+纸张问题	Paper Problem
+碳粉不足	Low toner
+纸张来源无效	Invalid paper source
+编辑客户	Edit Client
+类型	&Genre
+编辑	Edit
+编辑客户信息	Edit Carousel Item
+缩小标签预览。	Zoom out the label preview.
+缩小预览	Smaller Preview
+缩略图	Thumb
+编辑配置	Edit Configuration
+缩略图刷新失败：	Thumbnail refresh failed:
+缺纸	Paper Out
+缩略图 小 [trackbar] 大 — 每行 N 个	Thumbnail Small [trackbar] Large — N per row
+缺少公钥资源。	Public key resource is missing.
+缩略图大小	Thumbnail Image Size Width
+继续打印：第 	Continue Printing: Page
+脱机	Is offline
+表格中有临时修改，尚未写回 Excel。\r\n\r\n	There are temporary changes in the table that have not yet been written back to Excel.
+自动读取失败：	Automatic reading failed:
+编辑标签方案	Edit Tag Scheme
+至少保留一列显示。	Keep at least one column displayed.
+联系方式	Contact Information
+表格中的数据可以直接修改。修改只在本次导入中有效，不会写回 Excel；黄色单元格表示已临时修改。点击最左列整格即可勾选或取消。	The data in the table can be modified directly. Changes are only valid for this import and will not be written back to Excel; yellow cells indicate temporary changes. Click the entire cell in the leftmost column to select or deselect it.
+自动备份	Auto Backup
+设为常用	Set as frequently-used
+设为常用标签	Set as a frequently used tag
+让标签预览适应窗口。	Fit the label preview to the window.
+记录客户、模板、Excel、打印机、勾选行、实际份数、结果和失败原因。	Record customers, templates, Excel, printers, checked rows, actual number of copies, results, and reasons for failure.
+设置	Settings
+设为默认方案	Set as Default Plan
+设置客户分组	Set up customer groups
+记录方案使用次数失败: 	Failed to record the number of times the plan was used:
+设置客户分组…	Set up customer groups…
+设置常用分组…	Set Common Groups...
+设置常用分组	Set up frequently used groups
+设置会保存，下次打开程序时继续生效。	The settings will be saved and will continue to be in effect the next time the program is opened.
+试打 1 张	Test print 1
+试打-	Test Call -
+设置：勾选模式、弹窗设置、默认打印份数显示。	Settings: Check mode, pop-up settings, and default number of copies to print.
+试打-成功	Test Call - Successful
+试打-失败	Test Call - Failed
+试打完成：Excel 第 	Typing Test Completed: Excel Page
+试打失败：Excel 第 	Test run failed: Excel
+试用期内可直接打印；点击可查看本机机器码并输入激活码。	Printing is available during the trial period. Click to view the device code and enter the activation code.
+试用期已结束（检测到系统时间回退）	Trial period has ended (system time rollback detected)
+试用期已结束，请激活	The trial period has ended. Please activate.
+该客户暂无启用的标签方案。\r\n请到“客户与模板管理”中新增或启用方案。	This customer currently has no enabled tag scheme.\r\nPlease go to "Customer and Template Management" to add or enable a plan.
+试用至 	Trial until
+试用期已结束（试用至 	Trial period has ended (trial until
+该客户还没有标签方案。\r\n点击右上角“＋ 新增方案”设置 Excel、模板与打印规则。	This customer does not yet have a label plan.\r\nClick "+ Add Plan" in the top-right corner to set up Excel, templates, and printing rules.
+试用期至 	Probationary period until
+说明	Description
+试用记录异常，请激活	Trial record exception. Please activate.
+该模板方案已停用，不能打印。	This template scheme has been deactivated and cannot be printed.
+请先打开 Excel 并选中一行数据	Please open Excel and select a row of data first
+请先选择一个存在的 .btw 模板。	Please select an existing .btw template first.
+请先粘贴激活码。	Please paste the activation code first.
+请先选择存在的 BarTender 模板。	Please select an existing BarTender template first.
+请先选择并打开标签模板。	Please select and open the label template first.
+请先选择存在的 Excel 数据库。	Please select an existing Excel database first.
+请先勾选要修改的方案。	Please select the plan you want to modify first.
+请先选择一个存在的 Excel 文件。	Please select an existing Excel file first.
+请先选择标签模板	Please select a label template first
+该模板方案当前状态为「	The current status of this template plan is "
+请先选择要重命名的分组。	Please select the group you want to rename first.
+请先选择标签模板。	Please select a label template first.
+请填写客户名称。	Please enter the customer name.
+请先选择打印机。	Please select a printer first.
+请填写客户编码。	Please enter the customer code.
+请填写标签方案名称。	Please enter the name of the label scheme.
+请先选择要调整顺序的分组。	Please select the group whose order you want to adjust first.
+请选中一行数据	Please select a row of data
+请先选择要删除的分组。	Please select the group you want to delete first.
+请选择客户	Please select a customer
+请先选择并打开标签模板；当前模板没有命名字段。	Please select and open the label template first; the current template has no named fields.
+请至少选择一项要修改的内容。	Please select at least one item to modify.
+读取 Excel 失败	Failed to read Excel file
+请选择左侧客户，或新增客户。	Please select a customer on the left or add a new customer.
+读取 Excel 失败：	Failed to read Excel:
+读取使用说明失败：\r\n	Failed to read instructions for use:
+读取公钥失败：	Failed to read public key:
+读取客户配置失败，将自动重建: 	Failed to read client configuration. It will be automatically recreated:
+读取打印日志失败: 	Failed to read print log:
+读取打印机列表失败: 	Failed to read printer list:
+读取旧版配置失败 	Failed to read old configuration
+读取工作表	Read Worksheet
+读取模板字段失败：	Failed to read template field:
+调整数据列的显示顺序、宽度、显示/隐藏和冻结。冻结只对从左侧开始连续勾选的可见列生效；\r\n	Adjust the display order, width, show/hide, and freeze of data columns. Freezing only applies to visible columns that are consecutively selected starting from the left.
+读取 Excel 失败：\r\n	Failed to read Excel:
+读取方案配置失败 	Failed to read plan configuration
+软件尚未激活。	The software has not been activated.
+软件尚未激活，试用期已结束	The software has not been activated, and the trial period has ended.
+请输入分组名称。	Please enter a group name
+软件激活	Software Activation
+软件激活 / 本机机器码	Software Activation / Native Machine Code
+读取激活信息失败：	Failed to read activation information:
+输出槽已满	Output tray is full
+这个工作表是空的。	This worksheet is empty.
+还没有可映射的模板字段。请先选择标签模板。	There are no template fields to map yet. Please select a label template first.
+进入打印工作区	Enter the Print Workspace
+返回模板选择	← Back to Template Selection
+还没有常用标签。\r\n请在客户模板卡片页点击 ☆ 收藏，或到“客户与模板管理”中设置常用方案。	There are no frequently used tags yet.\r\nPlease click ☆ Favorite on the Customer Template Card page, or go to "Customer and Template Management" to set up frequently used options.
+这个 Excel 文件里没有找到带数据的表格。	No tables with data were found in this Excel file.
+适应	adaptation
+连接超时	Connection timeout
+这个激活码不属于这台电脑（机器码不同）	This activation code does not belong to this computer (different machine code).
+这里的常用分组独立于客户方案分组；重命名或删除会作用于所有常用标签。	The frequently used groups here are independent of the customer program groups; renaming or deleting them will affect all frequently used tags.
+适应标签比例	Adapt to label scale
+适应窗口	(c) an Adaptation Window
+选中行数	Selected rows
+选择 BarTender 标签模板	Select BarTender Label Template
+进入模板选择 →	Go to Template Selection →
+选择客户	Select Client
+退出多选	Exit Multiple Selection
+选择…	Select ...
+选择 BarTender 标签模板。	Select a BarTender label template.
+选择客户 Excel 数据库	Select Customer Excel Database
+选择客户，进入该客户的标签模板卡片页。常用标签可直接从左侧进入。	Select a customer to access the tag template card page for that customer. Common tags can be accessed directly from the left.
+选择数据源 Excel	Select Data Source Excel
+选择已有分组，或直接输入新分组名；留空表示“未分组”。保存后立即生效。	Select an existing group or enter a new group name directly; leave blank for "Ungrouped." Takes effect immediately after saving.
+选择模板	Choose Template
+选择最近的模板，或直接粘贴 .btw 模板路径后按回车。	Select the most recent template, or paste the .btw template path directly and press Enter.
+速度 	Speed
+选择模板并选中一行数据后，这里显示实时预览	After selecting a template and a row of data, a real-time preview will be displayed here.
+选择配置备份	Select Configuration Backup
+速度读取失败：	Speed reading failed:
+配置备份 (*.zip)|*.zip	Configuration Backup (*.zip)|*.zip
+配置备份 (*.zip)|*.zip|所有文件 (*.*)|*.*	Configuration Backup (*.zip)|*.zip|All Files (*.*)|*.*
+配置位置	Configuration Location
+配置为空	Configuration is empty
+选择 Excel 数据文件。	Select an Excel data file.
+配置导出与恢复	Configuration Export and Restore
+邮箱	Mailbox
+重命名	Rename
+配置状态	Configuration status
+配置备份 / 恢复	Configuration Backup/Restore
+重新生成这个方案的缩略图（需要模板、数据源和字段映射正常）	Regenerate the thumbnail for this scenario (requires template, data source, and field mapping to be correct)
+重新读取 Excel	Reload Excel
+重新读取 Excel 文件。会丢弃尚未写回 Excel 的临时修改。	Reload the Excel file. Temporary changes that have not been written back to Excel will be discarded.
+配置异常	Configuration error
+重新读取当前模板（模板修改保存后点此刷新，无需重新选择）。	Reload the current template (click here to refresh after saving the template changes; no need to reselect).
+重命名或删除分组会应用到当前客户的所有标签方案；删除分组后方案变为“未分组”。	Renaming or deleting a group will be applied to all label schemes for the current customer. After the group is deleted, the scheme will become "Ungrouped."
+隐藏此列「	Hide column
+重新读取模板	Reload Template
+需要激活	Require Activation
+需要更新打印机驱动	Printer driver needs to be updated
+需要维修	Maintenance required
+预热中	Warming Up
+配置由软件自动创建和维护；保存时自动保留上一版。导出文件不包含 Excel、BarTender 模板、授权文件和试用记录。	The configuration is automatically created and maintained by the software; the previous version is automatically retained when saved. The exported file does not contain Excel, BarTender templates, license files, or trial records.
+需要人工干预	Human intervention required
+顺序	Sequence
+重新读取模板并生成当前行的预览。	Reload the template and generate a preview of the current row.
+预览失败\r\n\r\n	Preview failed
+预览失败：请查看预览区提示	Preview failed: Please check the message in the preview area
+预览	Preview
+预览已更新：	Preview updated: 
+预览失败：\r\n	Preview failed
+预览生成失败\r\n\r\n	Preview generation failed
+驱动	Drive
+默认	Default
+预览：未选择行	Preview: No row selected
+高频配件	High-frequency accessories
+预览第 	Preview row 
+预览 · 	Prev
+默认份数默认 1 张；空/无效份数回退默认份数；停用默认份数时空/无效份数按 1 张打印。	The default number of copies is 1. If the number of copies is empty or invalid, the default number of copies will be used. When the default number of copies is disabled, empty or invalid numbers of copies will be printed as 1 copy.
+默认打印份数已改为 	Default number of copies has been changed to
+预览模板和数据	Preview Template and Data
+默认打印机	Default printer
+默认打印份数	Default Number of Copies
+默认打印份数（正整数，每次启动重置为 1）。只对已勾选且列表份数为空/无效的行生效。	Default number of copies to print (positive integer, reset to 1 each time the application is launched). Applies only to rows that are checked and have a blank/invalid number of copies in the list.
+默认方案	Default Scheme
+（剩余 	remaining
+默认方案置顶	Pin Default Plan
+（已停用）	Deactivated
+（无效）	%s (Invalid)
+（有未匹配字段）	(Unmatched fields)
+（模板未使用）	(Template not used)
+（默认）	(Default)
+（清空默认，打印时选择）	(Clear by default, select when printing)
+（默认份数）	(Default number of copies)
+（未勾选，仅预览）	 (not checked, preview only)
+）。请检查打印机驱动、连接和队列状态。	). Please check the printer driver, connection, and queue status.
+（不修改）	(No changes)
+＋ 新增方案	＋ Add Plan
+）。\r\n请激活后继续使用本系统。	）。\r\nPlease activate the system before continuing to use it.
+，其中 	, where
+－ 缩小	ZOOM\nOUT
+，且默认份数已停用；将按 1 张打印。可直接输入有效份数。	, and the default number of copies has been disabled; it will be printed as 1 copy. The valid number of copies can be entered directly.
+＋ 放大	Zoom
+，将按默认份数 	, will be printed in the default number of copies
+＋ 新增客户	Add New Client
+；未找到「打印份数」列，勾选后按默认份数 	; "Number of Copies" column not found. Check the box and print the default number of copies.
+；未勾选时保持原值，勾选后才会按默认份数 	; The original value is retained when not checked, and the default number of copies is used only when checked.
+；未勾选时保持原值；勾选后若仍为空/无效，将按 1 张打印。	; Keep the original value when not checked; If it is still empty/invalid after checking, 1 copy will be printed.
+；未找到「打印份数」列，勾选后每行按 1 张打印	; The "Number of Copies" column was not found. After checking, each row will be printed as 1 copy.
+帮助	Help
+高级设置	Advanced Settings
+系统设置	System Settings
+工具	Tools
+语言	Language
+语言设置	Language
+重置	Reset
+默认设置	Default settings
+已启用	Enabled
+已停用	Disabled
+删除	Delete
+添加	Add
+复制	Copy
+粘贴	Paste
+刷新	Refresh
+清空	Clear
+退出	Exit
+返回	Back
+打开	Open
+浏览	Browse
+选择	Select
+方案	Scheme
+映射	Mapping
+编码	Code
+日期	Date
+操作	Action
+是	Yes
+否	No
+全部	All
+合计	Total
+总计	Total
+自动	Auto
+手动	Manual
+标签打印工具 V3.0	Label Print Tool V3.0
+客户与模板管理	Customers & Templates
+新会话	New Session
+状态：就绪	Status: Ready
+生图	Image Gen

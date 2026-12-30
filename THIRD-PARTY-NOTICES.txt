@@ -1,0 +1,16 @@
+本程序使用了以下第三方组件（各自遵循其原始许可）：
+
+1. PdfiumViewer 2.13.0 — Apache License 2.0
+   https://github.com/pvginkel/PdfiumViewer
+2. PDFium (pdfium.dll) — BSD 3-Clause License
+   https://pdfium.googlesource.com/pdfium/
+3. PDFsharp 1.50 — MIT License
+   http://www.pdfsharp.net/
+4. NPOI (NPOI.dll, NPOI.OOXML.dll, NPOI.OpenXml4Net.dll, NPOI.OpenXmlFormats.dll)
+   — Apache License 2.0
+   https://github.com/nissl-lab/npoi
+5. ICSharpCode.SharpZipLib — MIT License
+   https://github.com/icsharpcode/SharpZipLib
+
+PDF 拼版导出使用 PDFsharp 的 XPdfForm（Form XObject）保留源 PDF 的矢量内容。
+PDF 拼版打印通过 Windows 上已安装的 PDF 阅读器命令行输出，程序自身不在打印前将页面栅格化。

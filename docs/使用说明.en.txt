@@ -1,0 +1,166 @@
+Label Printing Management System V3.0 User Manual
+Version Date: 12/25/2026
+============================================================
+
+I. Software Description
+This program is a single-file/single-program label printing management system that integrates customer label template configuration with the label printing workspace.
+A customer can configure multiple label solutions; each solution can be linked to a separate Excel database, BarTender template, printer,
+Field mapping and printing rules. After setting it once, it will be stored in long-term memory. You can then select it from the home page, quick customer selection, or common tags to print.
+
+2. Read-only principle (important)
+1. Throughout the entire process, the software only reads the customer's Excel database and BarTender templates. It does not modify, overwrite, or write back to the original files, nor does it write to the templates.
+2. The number of copies to be printed, checkmarks, search filters, sorting, dragging of table headers, column widths, hiding of columns, etc., are all temporary interface operations in this workspace.
+No confirmation is required, and no data will be written back to Excel or to the template.
+3. When entering the print workspace, a one-time session configuration will be created for the current profile. After leaving the workspace, the temporary changes in this session
+Will be discarded; the next time you enter, it will be reloaded according to the customer plan and the original Excel/template saved in the system.
+4. Customer binding, paths, printers, field mappings, common labels, print logs, etc., are all stored separately under Config in the program directory.
+
+III. Installation and Startup
+1. Copy the entire program folder to the local computer, for example, D:\Soft\Label Printing Management System.
+2. Double-click "Label Printing Management System V3.0.exe" to run it.
+3. When launched for the first time, the program will automatically create folders such as Config, Logs, and tmp in its own directory.
+4. This version does not pre-set any customer data. For first-time use, please go to "Customer and Template Management" to add new customers and tag schemes.
+
+4. Interface Navigation
+Left Navigation: Home, Common Labels, Printing Tools, Customer and Template Management, Print Log, Configuration Backup/Restore.
+Top: Quick customer selection, customer/template management buttons, configuration status badges; settings, help, and window controls in the top-right corner.
+Bottom status bar: Recent actions, log entry, license/trial information, and system status.
+
+If there are no customers or no plans have been created yet, you can directly click on "Print Tools" on the left to access the same interface as the Print Workspace:
+Click "Select..." directly in the "Database" and "Template" rows to select the Excel and BarTender templates. After setting up the printer, check the data to print.
+The "Printing Tool" is not linked to any client or solution. Its own data sources, templates, mappings, and printing settings are stored separately in
+Config\free_print.xml. It is not written to the customer solution, nor is it written back to the original Excel file or template. Click "← Back to Home" in the top-left corner to return to the workbench.
+
+After entering the print workspace, the left navigation panel will be collapsed, and the settings/preview area and the bottom data table will use a full-width layout;
+The dark gray "← Back to Template Selection" button in the top-left corner allows you to return to the customer template card page.
+Click "Switch Customer" in the top-right corner to return to the home page and select a new customer.
+
+5. Initial Configuration Steps
+1. Open "Customer and Template Management," click "+ Add Customer," and fill in the customer code, customer name, and remarks.
+2. After selecting the customer, click "+ Add Profile," enter the profile name, and select the Excel database, worksheet, and BarTender template.
+Select the default printer and printing parameters.
+3. When saving a scenario, the program reads the template fields and Excel columns, automatically matches fields with the same name, and checks whether the binding is complete.
+4. If necessary, you can manually adjust the field mapping, the display order/width/show/hide/freeze of columns, the default number of copies to print, and the selection mode in the template editor.
+Pop-up settings, default schemes, favorites, etc.
+5. After saving, the campaign will be added to the customer's template card page, and thumbnails will be automatically generated/cached.
+6. To add a program to "Favorite Tags," click the star icon in the top-right corner of the template card.
+7. Press and drag a row in the customer list on the left to adjust the order of customers; press and drag a plan card on the right to adjust the order of plans within that customer.
+The order will be saved and retained the next time it is opened. Drag-and-drop sorting is temporarily disabled when the customer list has a search or "Show exceptions only" filter applied.
+8. There is a small ↻ icon to the right of each design card title. Click it to regenerate the thumbnail for that design. It is located on the title line and does not cover the thumbnail.
+If the plan status is abnormal, the specific reason will be shown when you refresh.
+9. Above the cards on the Management page, Customer Template Card page, and Frequently Used Tags page, there is a "Thumbnail Size – Small to Large" slider, with "N per row" displayed on the right.
+Drag to the right for larger thumbnails and fewer per row, and to the left for smaller thumbnails and more per row. The cards will automatically rearrange and remember your last selection.
+When the thumbnail is small, secondary text such as the data source is hidden, and the card buttons still retain "Edit Configuration / Preview / Print."
+10. Customer plans can be grouped under custom names: Click "Manage/Add Group" above the card to add, rename, or delete groups, and use "↑ Move Up / ↓ Move Down" to adjust the display order of the groups.
+You can also directly enter a new group name in the "Customer Groups" section of the Scenario Editor, or right-click on the card and select "Set Customer Group...".
+When "All Groups" is selected, the data is displayed in sections according to the group titles. You can also select a single group to filter in the drop-down box.
+11. Frequently used tags have a separate "Frequently Used Groups": Click "Manage/Add Group" on the Frequently Used Tags page to maintain the group name. You can also use "↑ Move Up / ↓ Move Down" to adjust the order.
+Right-click on the card and select "Set Common Group..." to choose the group it belongs to, or enter it in the "Common Groups" section of the scheme editor.
+When "All Groups" is selected, section headings are displayed according to common groups.
+12. In the top-right corner of the management page, you can select multiple options under "Batch Settings" to modify customer groups, frequently used groups, enable/disable status, or default printers all at once.
+13. The "Multiple Selection" button has been added to the customer template card page: After clicking, a checkbox will appear on each template card, allowing you to select multiple templates consecutively.
+Click "Batch Settings" again to modify customer groups, frequently used groups, enable/disable status, or default printer. After modification, the multi-selection mode will automatically exit.
+14. The "Batch Configuration of Plans" window lists all plan names for the current customer (deactivated plans are marked with "(Deactivated)").
+You can check the boxes or use "Select All/Deselect All," then select the items you want to modify and click "Apply" to make the changes take effect.
+13. The group header displays the number of templates. Click the header to collapse/expand the group. The cards within the group are automatically arranged according to the current thumbnail size.
+14. Double-click the template thumbnail to open the large image preview; press Ctrl+F on the Common Labels, Customer Templates, Management Page, and Print Log Page to quickly focus on the search box.
+
+6. Common Labels and Customer Template Cards
+1. After the software is launched, it defaults to the Frequently Used tab. Favorited customers and templates will be displayed here, showing up to 10 frequently used cards.
+2. You can search by customer name/customer code/template name, sort by most recent use, frequency of use, and name, and pin the default plan to the top.
+The "Recently Used" table is no longer displayed separately at the bottom of the "Frequently Used Tags" page. The most recent usage time is still used for card sorting and quick positioning.
+3. On the "Home" page, double-click a customer in the list of selected customers to access the template card page for that customer;
+You can also directly access it from the "Quick Select Customer" option at the top.
+4. The card only retains the template thumbnail, status, plan name, printer prompt, data source (hidden when the thumbnail is small), and favorite star.
+Secondary information such as customer/group rows, dimensions, most recent use, and number of uses have been removed, and the card height has been compressed.
+5. Plans with abnormal status (missing Excel, missing template, etc.) will be prohibited from printing; you can view the status prompt or fix it on the management page.
+A prompt will still appear if not all fields are mapped. After confirmation, you can continue printing (unmapped fields will use the template's default content or be left blank).
+"Normal" in green is only displayed when both the Excel file and the template are valid and the field mapping is successful. If the data source is not set, "Not Set" will be displayed in orange.
+If no default printer is set, it will not affect the plan status. The card will display an orange prompt indicating "No default set; you can select a printer when printing."
+
+7. Print Workspace
+1. Click the "Print" button at the bottom of the card to enter the print workspace for this plan, where the corresponding Excel file, template, printer, and mapping will be automatically loaded.
+2. The workspace follows the complete rules of the original label printing tool:
+- The default number of copies to print is fixed at 1 each time the printer is started, and is not memorized;
+- If the number of copies for the selected row is empty/invalid, print according to the default number of copies (default: 1 copy), and do not block the process;
+- When the default number of copies is disabled, blank/invalid copies will be printed as 1 copy;
+- In single-selection mode, only 1 row can be selected; in multiple-selection mode, multiple rows can be selected. After printing is completed, all selections will be automatically cleared.
+- Pop-up settings include no pop-up, confirm print, and all pop-ups. The default value for a new profile is "Confirm Print." When the number of copies is invalid, the process will no longer be interrupted, and printing will proceed with the default number of copies (or 1 copy if the default number of copies is disabled).
+- Selected rows are highlighted in light green, and cells with null values are highlighted in light pink as a warning;
+- When no rows are selected, clicking on a row will only preview it without printing. Only the selected rows will be printed.
+- The template, Excel file, printer, mapping, and checked rows will be verified before printing; the reasons for failure will be displayed.
+3. All printing operations, failures, and interruptions will be recorded in the "Print Log." The Print Log only retains the most recent 20 entries; once this limit is exceeded, the oldest records are automatically deleted.
+4. After successful printing, the most recent time and number of times the program was used are automatically recorded.
+5. Named data sources that are not used in the template (fields that are not bound to label objects) do not require corresponding columns in Excel.
+It will also not prevent printing.
+6. After successful printing, you can check the same row again to continuously print the same content repeatedly, with no restrictions on repeat printing.
+7. The template row "Select…" and the template edit icon are followed by a ↻ Refresh button: After modifying and saving the BarTender template,
+Click it to reload the current template and field mapping without having to select the template again.
+8. There is a "Floating" switch in the upper-right corner of the tag preview: When checked, the tag preview becomes a floating window that stays on top. You can press and hold the preview title or preview area to drag it to any location.
+The four sides and four corners of the floating window can be dragged to resize, and there is also a "◢" resize handle in the lower-right corner. The minimum size is 360×260.
+After floating, the resize bar will display the "Fit to Label Size" button, which can automatically adjust the size of the floating window based on the aspect ratio of the current label, ensuring that the label fills the preview area without leaving any empty space.
+Click the switch again (or press Esc) to dock it back to the top-right corner of the workspace.
+9. There is also a "Float" switch in the upper-right corner of the "Print Overview": After selecting it, the Print Overview and the "Print Selected" button will both become floating windows at the top.
+You can press and hold the Print Overview area to drag it. Click "Float" again or press Esc to return it to its original position. When only the label preview is floating, the position of the print checkmark button remains unchanged.
+10. Below "Print Selected" is the "Print 1 Test Copy" button: Directly print 1 copy of the currently previewed line, 1 sheet, without displaying the "Print Test Copy?" confirmation dialog.
+Not affected by the settings for "No Pop-up Windows"/"Confirm Print"/"All Pop-up Windows"; unmapped fields will not trigger confirmation either, and a test print will be performed directly based on the default content of the template.
+Disabled only when there is no template, no current preview line, or no printer selected; the reason is only recorded in the status bar and log when the printer actually fails.
+11. If the printer stops midway through a batch print job and has successfully printed part of it, a pop-up window will display "Number of lines completed/Number of sheets completed, Total number of lines/Total number of sheets in this batch."
+Failure Location and Reason” and asks “Do you want to continue printing the remaining content?” Selecting "Yes" will continue printing the remaining lines from the next unfinished line.
+Rows that have already been successfully printed will not be reprinted; select "No" to stop, and the unprinted rows will remain checked.
+12. There are also "Float" switches to the right of the "Data and Print Settings" heading in the workspace and to the far right of the data table filter bar below:
+After checking, the entire data and print settings area (including the Print Preview/Test Print button) and the entire lower data table area (including the filter bar/checkbox table)
+Each becomes an independent floating window that can be dragged and resized. The original position displays the "Floating" prompt, and the positions of other areas remain unchanged.
+Click "Float" again or press Esc to restore each pane to its docked position. The three areas (Settings, Label Preview, and Data Table) can be floated independently at the same time.
+
+8. Template Preview and Validation
+1. Click "Preview" on the card or management page to open a large preview of the template.
+2. The preview displays the template path, database path, worksheet, field mapping status, and the customer, customer code,
+Inventory code, actual quantity, and preview line number.
+3. Supports previous/next line, zoom in/out, fit to window, and exporting to PNG and PDF.
+4. Real errors such as templates that cannot be opened, Excel files that cannot be read, and fields that do not match will be displayed in the preview area for easy troubleshooting.
+5. Preview only reads data and does not modify Excel or the template.
+
+IX. Print Log
+1. Record customer, customer code, program, template, Excel path, worksheet, operator, checked rows, actual number of copies per row,
+Information such as printers, results, reasons for failure, etc.
+2. You can search by keyword, and double-click to return to the workspace of the corresponding plan (normal verification must be completed first).
+You can filter by results and time range, and click "Export CSV" to export the current filtered results.
+
+10. Configuration, Backup, and Recovery
+1. Customer and solution configurations are located in the Config folder of the program directory:
+- Config\manager.xml: Indexes for clients, solutions, common, default, number of uses, etc.;
+- Config\Schemes\: Independent print settings for each scheme (paths, mappings, column layouts, print behaviors, etc.);
+- Config\Backups\: The previous version of the configuration backup that is automatically retained when saved;
+- Config\Thumbnails\: Template thumbnail cache.
+2. The "Configuration Backup/Restore" page allows you to export a ZIP backup and import a ZIP configuration.
+3. Importing a configuration will not delete or modify the original Excel/BarTender template. The current configuration will be automatically backed up again before importing.
+4. After modifying the program, the next time you enter the workspace of the program, it will be loaded according to the new program configuration.
+5. Automatic backups retain up to the 20 most recent files. Once this limit is exceeded, the oldest backup is automatically deleted.
+6. The program allows multiple windows to be opened and run simultaneously (suitable for multiple operators to view or print at the same time). The window positions, last page, and last customer will be recorded separately in Config\ui_state.xml.
+When editing the same customer configuration in multiple windows simultaneously, it is still recommended to save the changes in only one window to avoid overwriting each other.
+
+11. Authorization and Trial Use
+1. A 7-day trial is available when the system is not activated, starting from the date of the system's first launch. All features can be used normally during the trial period.
+2. The bottom status bar and system settings will display the trial expiration date and the number of days remaining. The print workspace will also be enabled based on the trial status.
+3. After the trial period expires, activation is required to start using the software. Click on the license information in the lower right corner or "Settings → Software Activation,"
+You can view the machine code of this device and enter the activation code.
+4. The activation code is linked to the computer. A new activation code is required after changing computers or reinstalling the operating system.
+5. Trial records are encrypted and stored in multiple locations. Deleting a single trial file or resetting the system clock will not reset the trial.
+
+XII. Remarks
+1. This software does not modify or delete the original Excel files/templates. Deleting customers/proposals only removes the internal configurations within the software.
+2. It is recommended to stop batch printing before closing the program to avoid interruption of print jobs.
+3. If the template fails to open, please check whether the BarTender template file exists and whether BarTender can be opened normally on the local computer.
+As well as whether the template path and fields have changed.
+
+XIII. Contact Information
+Email: your-email@example.com
+WeChat: YourWeChatID
+The right side of the Help window displays contact information and a WeChat QR code. Click on the email address to open an email, or click on the WeChat ID to copy it.
+
+[Serial number printing]
+If selected products need different serial numbers such as 1/N, 2/N ... N/N on each label, add a column manually to the Excel sheet with the header "序列号数量".
+For each row enter the number of different serial numbers to print (for example 8 for 8 cartons); the Excel column "打印份数" means copies per serial number.
+When the column is missing or the cell is empty, the value is treated as 1, so ordinary labels are unaffected; the program does not add columns to the sheet automatically.
+The BarTender template must use a serial-number data source to generate 1/N ... N/N; the program only passes the serial count to BarTender and does not modify Excel or the template.
