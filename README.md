@@ -6,6 +6,14 @@ Windows 桌面端标签批量打印与管理系统，使用 **C# / WinForms / .N
 > 本仓库是从实际交付项目整理出的源代码，用于交流与二次开发。
 > **授权签名私钥、注册包/生成器以及生产用试用密钥均不在仓库中**，详见文末「授权与安全说明」。
 
+## 下载安装
+
+- **最新安装程序（GitHub Releases）**：https://github.com/zk634073422-byte/label-print-manager/releases/latest
+- **直接下载 V3.0 安装包**：https://github.com/zk634073422-byte/label-print-manager/releases/download/v3.0.0/LabelPrintManager_V3.0_Setup.exe
+- 安装包大小约 9 MB，适用于 Windows x86 / .NET Framework 4.x。
+- **首次运行自动开始 7 天免费试用，无需注册码**；试用期内可使用全部功能，到期后需输入注册码激活。
+- 安装包只包含程序本体和运行依赖，不含注册包、注册机或任何授权私钥。
+- 安装包未做代码签名，Windows SmartScreen 可能提示“未知发布者”，选择“仍要运行”即可。
 ## 功能特性
 
 - **Excel 数据源**：读取 `.xls/.xlsx`（NPOI），表头映射、打印范围勾选、实时预览
