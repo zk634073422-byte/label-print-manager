@@ -119,7 +119,7 @@ namespace LabelTool
             p.Controls.Add(emailCaption);
 
             LinkLabel emailLink = new LinkLabel();
-            emailLink.Text = "634073422@qq.com";
+            emailLink.Text = "your-email@example.com";
             emailLink.AutoSize = true;
             emailLink.Font = new Font(this.Font.FontFamily, 10.5F, FontStyle.Bold);
             emailLink.LinkColor = Color.FromArgb(0, 112, 204);
@@ -130,7 +130,7 @@ namespace LabelTool
                 try
                 {
                     ProcessStartInfo psi = new ProcessStartInfo();
-                    psi.FileName = "mailto:634073422@qq.com";
+                    psi.FileName = "mailto:your-email@example.com";
                     psi.UseShellExecute = true;
                     Process.Start(psi);
                 }
@@ -154,7 +154,7 @@ namespace LabelTool
             copyHint.Margin = new Padding(0, 2, 0, 8);
 
             LinkLabel wechatLink = new LinkLabel();
-            wechatLink.Text = "IDDE1234";
+            wechatLink.Text = "YourWeChatID";
             wechatLink.AutoSize = true;
             wechatLink.Font = new Font(this.Font.FontFamily, 12F, FontStyle.Bold);
             wechatLink.LinkColor = Color.FromArgb(0, 112, 204);
@@ -164,8 +164,8 @@ namespace LabelTool
             {
                 try
                 {
-                    Clipboard.SetText("IDDE1234");
-                    copyHint.Text = "微信号 IDDE1234 已复制";
+                    Clipboard.SetText("YourWeChatID");
+                    copyHint.Text = "微信号 YourWeChatID 已复制";
                 }
                 catch { }
             };

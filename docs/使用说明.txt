@@ -155,8 +155,8 @@ Config\free_print.xml，不写入客户方案，也不写回原始 Excel 或模�
    以及模板路径和字段是否变化。
 
 十三、联系方式
-邮箱：634073422@qq.com
-微信：IDDE1234
+邮箱：your-email@example.com
+微信：YourWeChatID
 帮助窗口右侧显示联系方式和微信二维码；点击邮箱可打开邮件，点击微信号可复制。
 
 【序列号打印】

@@ -43,7 +43,7 @@ src/
   LabelTool/            # C# WinForms 源码（主程序）
   lang/                 # 中英文界面资源
   keys/publicKey.xml    # 授权校验公钥（公开，可公开）
-  contact_qr.png        # 作者客服微信二维码
+  contact_qr.png        # 客服二维码占位图（发布时请替换）
   icon.ico              # 程序图标
   BarTenderBridge.vbs   # BarTender 桥接脚本
 lib/                    # 编译所需第三方 DLL 与 pdfium.dll
@@ -64,7 +64,7 @@ cd label-print-manager
 
 脚本会调用 `csc.exe`（自动寻找 .NET Framework 4.x 的 32 位编译器）把 `src\LabelTool\*.cs` 编译为
 `bin\LabelToolManager.exe`，并把 `lib` 下的运行库、`BarTenderBridge.vbs` 复制到 `bin`。
-资源（图标、语言文件、公钥、客服二维码）通过 `/resource:` 嵌入。
+资源（图标、语言文件、公钥、占位二维码）通过 `/resource:` 嵌入。
 
 > 程序与 `pdfium.dll`、PDFsharp、PdfiumViewer 均为 x86（32 位）编译目标。
 
@@ -79,7 +79,7 @@ cd label-print-manager
 - `src\keys\privateKey.xml`（授权签名私钥）**未包含**在本仓库，也不会公开。
 - **注册包 / 注册机 / 安装程序 / 客户版压缩包**不在本仓库中。
 - `src\LabelTool\TrialService.cs` 中的 `GuardSecret` 已替换为占位字符串，直接编译出的程序只能用于功能体验；正式分发前请替换为你自己的试用签名密钥（至少 32 字符），且不要把它提交到公开仓库。
-- `src\contact_qr.png` 是作者的微信客服二维码；邮箱、微信号见程序“帮助”窗口。
+- `src\contact_qr.png` 已替换为说明性占位图，请换成你自己的客服二维码。
 - `src\keys\publicKey.xml` 仅用于离线验证授权码，属于公钥，不泄露私钥。
 - 配置目录下的客户数据、日志、`Config\*.xml`、`trial.dat` 等运行期文件均未包含在仓库中。
 

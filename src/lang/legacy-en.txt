@@ -508,7 +508,7 @@ _预览.png	_Preview.png
 成功	Success
 微信扫码添加	Add by scanning the WeChat QR code
 恢复客户默认	Restore Customer Defaults
-微信号 IDDE1234 已复制	WeChat ID IDDE1234 has been copied
+微信号 YourWeChatID 已复制	WeChat ID YourWeChatID has been copied
 恢复默认	Kembalikan ke default
 成功张数	Number of Successful Images
 所选打印机不是 Zebra 打印机	The selected printer is not a Zebra printer
