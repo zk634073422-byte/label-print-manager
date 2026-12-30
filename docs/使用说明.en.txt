@@ -155,8 +155,8 @@ XII. Remarks
 As well as whether the template path and fields have changed.
 
 XIII. Contact Information
-Email: your-email@example.com
-WeChat: YourWeChatID
+Email: 634073422@qq.com
+WeChat: IDDE1234
 The right side of the Help window displays contact information and a WeChat QR code. Click on the email address to open an email, or click on the WeChat ID to copy it.
 
 [Serial number printing]
